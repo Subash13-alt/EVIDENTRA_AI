@@ -37,7 +37,7 @@ All existing datasets in `backend/datasets/` are preserved unmodified:
 - `backend/datasets/video/` (SDFVD2.0 real/fake `.mp4` videos)
 - `backend/datasets/audio/` (MLAAD-tiny EN/DE real/fake `.wav` audio)
 
-## Quick Start (Windows 11 PowerShell)
+## Quick Start (Windows 11 PowerShell):
 
 ```powershell
 # 1. One-time setup
@@ -56,7 +56,7 @@ All existing datasets in `backend/datasets/` are preserved unmodified:
 .\backend\.venv\Scripts\python.exe scripts\evaluate_models.py
 ```
 
-## Key API Endpoints
+## Key API Endpoints:
 - `GET /health`
 - `GET /models/status`, `POST /models/unload`, `GET /models/evaluation`
 - `GET /datasets/status`, `GET /datasets/validate`
@@ -66,7 +66,7 @@ All existing datasets in `backend/datasets/` are preserved unmodified:
 - `GET /investigations/{id}/report`, `GET /investigations/{id}/report/pdf`
 - `POST /investigations/{id}/review`
 
-## Known Limitations
+## Known Limitations:
 - Academic/hackathon prototype; NOT court-admissible or commercial forensic software.
 - PyTorch in `.venv` may install CPU-only (`+cpu`); CUDA wheel can be installed separately (`pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124`) for GPU acceleration on RTX 3050.
 - `ExifTool` and `FFprobe` are optional external binaries on PATH; Python fallbacks (`Pillow`, `Mutagen`) work without them.
