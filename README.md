@@ -2,7 +2,7 @@
 
 Academic/hackathon digital forensic investigation platform built by **Team NEXOVATORS** with a preserved **React 19 + Vite + Tailwind CSS 4** frontend and a **FastAPI + LangGraph + Ollama** Python 3.11 backend designed for Windows 11 (16 GB RAM, 6 GB VRAM RTX 3050, ₹0 cloud budget).
 
-## Architecture: 14 Agents (7 Core + 7 Supporting)
+## Proposed Architecture: 14 Agents (7 Core + 7 Supporting)
 
 ### 7 Core Agents
 1. **Agent 1 — Image Detection Agent** (`backend/agents/image_agent/`): Independent evaluation of **Imagers/imager-1-pro** (AI-generated, ConvNeXt-Base, Apache 2.0), **abacusai/Smaug-AI-Image-Detector** (AI-generated, EmbeddingGemma-2, Apache 2.0), and **Xicor9/efficientnet-b0-ffpp-c23** (face manipulation only, FF++ C23). Never blindly averages distinct tasks.
