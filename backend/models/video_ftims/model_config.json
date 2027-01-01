@@ -1,0 +1,9 @@
+{
+  "model_id": "FTIMSDeepFake/deepfake-video-detector",
+  "version": "ffpp-c23",
+  "license": "Research / Education only (non-commercial, FaceForensics++ C23)",
+  "sigmoid_positive_label": "FAKE",
+  "calibrated_threshold": 0.5,
+  "threshold_calibrated": false,
+  "domain": "Facial deepfake video detection (16 aligned 224x224 face crops)"
+}

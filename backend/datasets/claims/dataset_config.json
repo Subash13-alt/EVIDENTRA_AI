@@ -1,0 +1,15 @@
+{
+  "dataset_name": "FEVER",
+  "purpose": "Optional claim verification evaluation benchmark (separated from live inference knowledge_base/)",
+  "expected_files": [
+    "fever_dev.jsonl",
+    "fever_train.jsonl"
+  ],
+  "supported_formats": [".jsonl", ".json", ".csv", ".tsv"],
+  "label_schema": ["SUPPORTS", "REFUTES", "NOT ENOUGH INFO"],
+  "paths": {
+    "evaluation_dir": "backend/datasets/claims",
+    "knowledge_base_documents": "backend/knowledge_base/documents"
+  },
+  "auto_train": false
+}

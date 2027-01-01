@@ -1,0 +1,114 @@
+{
+  "manifest_version": "2.0",
+  "hardware_target": "Windows 11, 16 GB RAM, NVIDIA RTX 3050 6 GB VRAM (CPU fallback supported)",
+  "loading_strategy": "lazy_sequential_loading",
+  "models": [
+    {
+      "key": "image_ffpp",
+      "model_id": "Xicor9/efficientnet-b0-ffpp-c23",
+      "agent": "Agent 1 – Image Forensics",
+      "task": "Face manipulation detection (FF++ C23)",
+      "runtime": "PyTorch",
+      "local_path": "backend/models/image/efficientnet_b0_ffpp_c23.pth",
+      "approx_size_mb": 16,
+      "optional": false,
+      "license": "Research / Academic (FaceForensics++ terms)"
+    },
+    {
+      "key": "image_imager",
+      "model_id": "Imagers/imager-1-pro",
+      "agent": "Agent 1 – Image Forensics",
+      "task": "AI-generated image detection (DALL-E 3, Midjourney v6, SDXL, SD3)",
+      "runtime": "PyTorch / Transformers (ConvNeXt-Base)",
+      "local_path": "backend/models/image_imager/pytorch_model.bin",
+      "approx_size_mb": 350,
+      "optional": false,
+      "license": "Apache 2.0"
+    },
+    {
+      "key": "image_smaug",
+      "model_id": "abacusai/Smaug-AI-Image-Detector",
+      "agent": "Agent 1 – Image Forensics",
+      "task": "AI-generated image detection (EmbeddingGemma-2, native 528px crops)",
+      "runtime": "PyTorch / sentence-transformers",
+      "local_path": "backend/models/image_smaug/model.safetensors",
+      "approx_size_mb": 870,
+      "optional": true,
+      "license": "Apache 2.0"
+    },
+    {
+      "key": "video_ftims",
+      "model_id": "FTIMSDeepFake/deepfake-video-detector",
+      "agent": "Agent 2 – Video & Synchronization",
+      "task": "Facial deepfake video detection (EffNet-B4 + Bi-LSTM w/ attention)",
+      "runtime": "ONNX Runtime",
+      "local_path": "backend/models/video_ftims/backbone.onnx + temporal.onnx",
+      "approx_size_mb": 78,
+      "optional": false,
+      "license": "Research / Education only (non-commercial, FaceForensics++ C23)"
+    },
+    {
+      "key": "video_gpttrace",
+      "model_id": "nakas/gpttrace-video-v8",
+      "agent": "Agent 2 – Video & Synchronization",
+      "task": "AI-generated video detection (Sora 2, Veo 3.1, Kling, Wan, Runway, Pika)",
+      "runtime": "ONNX Runtime (frames_fp16w)",
+      "local_path": "backend/models/video_gpttrace/onnx/frames_fp16w.onnx",
+      "approx_size_mb": 634,
+      "optional": true,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "audio_ftims",
+      "model_id": "FTIMSDeepFake/deepfake-audio-detector",
+      "agent": "Agent 3 – Audio Forensics",
+      "task": "Spoofed / synthetic speech detection (Wav2Vec2-XLS-R)",
+      "runtime": "ONNX Runtime",
+      "local_path": "backend/models/audio/w2v2/w2v2.onnx + w2v2.onnx.data",
+      "approx_size_mb": 1208,
+      "optional": false,
+      "license": "Research / Education only (non-commercial, ASVspoof 2019 LA)"
+    },
+    {
+      "key": "source_openclip",
+      "model_id": "laion/CLIP-ViT-B-32-laion2B-s34B-b79K",
+      "agent": "Agent 6 – Source Finder",
+      "task": "Visual semantic similarity embeddings (FAISS index)",
+      "runtime": "OpenCLIP / PyTorch",
+      "local_path": "backend/models/source_clip/open_clip_pytorch_model.bin",
+      "approx_size_mb": 605,
+      "optional": true,
+      "license": "MIT"
+    },
+    {
+      "key": "ollama_lead",
+      "model_id": "qwen3.5:4b",
+      "agent": "Agent 4 – Claim RAG & Agent 7 – Lead Investigator",
+      "task": "Claim extraction, grounded verification & final report narrative",
+      "runtime": "Ollama (managed separately)",
+      "approx_size_mb": 3300,
+      "optional": false,
+      "license": "Apache 2.0"
+    },
+    {
+      "key": "ollama_secondary",
+      "model_id": "gemma3:latest",
+      "agent": "Optional secondary Ollama LLM",
+      "task": "Optional local reasoning fallback (never loaded simultaneously with qwen3.5:4b)",
+      "runtime": "Ollama (managed separately)",
+      "approx_size_mb": 3400,
+      "optional": true,
+      "license": "Gemma Terms of Use"
+    },
+    {
+      "key": "ollama_embed",
+      "model_id": "nomic-embed-text:latest",
+      "agent": "Agent 4 – Claim RAG & Agent 12 – KB Management",
+      "task": "Dense embeddings for FAISS knowledge base",
+      "runtime": "Ollama (managed separately)",
+      "approx_size_mb": 274,
+      "optional": false,
+      "license": "Apache 2.0"
+    }
+  ]
+}

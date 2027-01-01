@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@theme{--color-ink:#070d1a;--color-panel:#0d1729;--color-line:#1d2d4a;--color-cy:#38c6e8;--color-mute:#8494ad;--color-ok:#3fbf7f;--color-bad:#e5555f;--color-warn:#e2a93b}
+body{background:var(--color-ink);color:#e6edf7;font-family:"IBM Plex Sans",system-ui,sans-serif;font-size:14px}
+@utility panel{background:var(--color-panel);border:1px solid var(--color-line);border-radius:4px;padding:1rem;min-width:0}
+@utility btn{border:1px solid var(--color-line);border-radius:3px;padding:.4rem .8rem;cursor:pointer;display:inline-flex;gap:.4rem;align-items:center;&:hover{border-color:var(--color-cy)}&:disabled{opacity:.4;cursor:not-allowed}}
+@utility field{background:var(--color-ink);border:1px solid var(--color-line);border-radius:3px;padding:.45rem .7rem}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

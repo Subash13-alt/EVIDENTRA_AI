@@ -1,0 +1,143 @@
+{
+  "agent_id": "dataset_validation",
+  "agent_name": "Dataset Validation Agent",
+  "generated_at": "2027-01-01T09:29:45.531106+00:00",
+  "processing_time_sec": 23.116,
+  "read_only_guarantee": "No files inside backend/datasets/ were modified, moved, renamed, or deleted.",
+  "datasets": [
+    {
+      "name": "Image Forensics Dataset (real/fake)",
+      "agent": "image",
+      "actual_path": "C:\\Users\\Subash P\\Downloads\\EVIDENTRA_AI_COMPLETE\\backend\\datasets\\image",
+      "file_count": 10905,
+      "size_mb": 110.71,
+      "labels": {
+        "real": 5413,
+        "fake": 5492
+      },
+      "class_balance": {
+        "ratio_real": 0.496,
+        "balanced": true,
+        "warning": null
+      },
+      "possible_leakage_filename_overlap": 0,
+      "source_url": "User-supplied local dataset",
+      "license": "Check original dataset terms (academic demo)",
+      "validation_status": "READY",
+      "integration_status": "INTEGRATED (evaluation + calibration)",
+      "corrupt_samples": [],
+      "duplicates_in_sample": 0
+    },
+    {
+      "name": "SDFVD2.0 Small Scale Deepfake Video Dataset",
+      "agent": "video",
+      "actual_path": "C:\\Users\\Subash P\\Downloads\\EVIDENTRA_AI_COMPLETE\\backend\\datasets\\video",
+      "file_count": 926,
+      "size_mb": 850.0,
+      "labels": {
+        "real": 456,
+        "fake": 470
+      },
+      "class_balance": {
+        "ratio_real": 0.492,
+        "balanced": true,
+        "warning": null
+      },
+      "possible_leakage_filename_overlap": 0,
+      "source_url": "SDFVD2.0",
+      "license": "Academic / Research use",
+      "validation_status": "READY",
+      "integration_status": "INTEGRATED (evaluation + calibration)",
+      "corrupt_samples": [],
+      "duplicates_in_sample": 0
+    },
+    {
+      "name": "MLAAD-tiny Audio Deepfake Dataset (EN/DE)",
+      "agent": "audio",
+      "actual_path": "C:\\Users\\Subash P\\Downloads\\EVIDENTRA_AI_COMPLETE\\backend\\datasets\\audio",
+      "file_count": 15288,
+      "size_mb": 3371.39,
+      "labels": {
+        "real": 7390,
+        "fake": 7898
+      },
+      "class_balance": {
+        "ratio_real": 0.483,
+        "balanced": true,
+        "warning": null
+      },
+      "possible_leakage_filename_overlap": 7388,
+      "source_url": "https://deepfake-total.com/mlaad",
+      "license": "Academic / Research use",
+      "validation_status": "READY",
+      "integration_status": "INTEGRATED (evaluation + calibration)",
+      "corrupt_samples": [],
+      "duplicates_in_sample": 0
+    },
+    {
+      "name": "Claim RAG / Fake News / Multilingual News Datasets",
+      "agent": "claim",
+      "actual_path": "C:\\Users\\Subash P\\Downloads\\EVIDENTRA_AI_COMPLETE\\backend\\datasets\\claims",
+      "file_count": 221,
+      "size_mb": 415.87,
+      "labels": {
+        "structured_text_files": 10,
+        "image_files": 211
+      },
+      "source_url": "Local preserved collections (ISOT, Fake or Real News, Fake News Detection, Multilingual News)",
+      "license": "See individual dataset READMEs (academic demo)",
+      "validation_status": "READY",
+      "integration_status": "PRESERVED_READ_ONLY (SciFact corpus optional; FEVER 8GB dump excluded)",
+      "missing_files": [
+        "SciFact corpus (not present in claims/)"
+      ],
+      "corrupt_samples": []
+    },
+    {
+      "name": "C2PA Public Test Files",
+      "agent": "metadata",
+      "actual_path": "C:\\Users\\Subash P\\Downloads\\EVIDENTRA_AI_COMPLETE\\backend\\datasets\\metadata\\public-testfiles-main",
+      "file_count": 172,
+      "size_mb": 42.42,
+      "labels": {
+        "test_media_and_manifests": 172
+      },
+      "source_url": "https://github.com/c2pa-org/public-testfiles",
+      "license": "MIT / CC-BY (C2PA public test suite)",
+      "validation_status": "READY",
+      "integration_status": "INTEGRATED (c2pa-python verification testing)",
+      "corrupt_samples": []
+    },
+    {
+      "name": "COVERAGE Copy-Move Forgery Database",
+      "agent": "source",
+      "actual_path": "C:\\Users\\Subash P\\Downloads\\EVIDENTRA_AI_COMPLETE\\backend\\datasets\\source_images\\Coverage",
+      "file_count": 200,
+      "size_mb": 139.85,
+      "labels": {
+        "images_tif": 200,
+        "originals_dir_extras": 0
+      },
+      "source_url": "https://github.com/wenbihan/coverage",
+      "license": "Academic / Research use (cite Wen et al., ICIP 2016)",
+      "validation_status": "READY",
+      "integration_status": "INTEGRATED (pHash + OpenCLIP FAISS reference index)",
+      "corrupt_samples": []
+    },
+    {
+      "name": "Backend Knowledge Base (documents & indexes)",
+      "agent": "claim",
+      "actual_path": "C:\\Users\\Subash P\\Downloads\\EVIDENTRA_AI_COMPLETE\\backend\\knowledge_base",
+      "file_count": 20,
+      "size_mb": 0.03,
+      "labels": {
+        "faiss_ready": true,
+        "bm25_ready": true
+      },
+      "source_url": "Local application index (separate from datasets/claims/)",
+      "license": "Derived from attached local reference documents",
+      "validation_status": "READY",
+      "integration_status": "OPERATIONAL"
+    }
+  ]
+}

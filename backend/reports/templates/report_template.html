@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>EVIDENTRA AI Forensic Report — {{investigation_id}}</title>
+  <style>
+    body { font-family: "IBM Plex Sans", system-ui, sans-serif; color: #111827; margin: 2rem; line-height: 1.5; }
+    h1, h2 { color: #0d1729; }
+    table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+    th, td { border: 1px solid #d1d5db; padding: 0.5rem; text-align: left; font-size: 0.9rem; }
+    th { background: #0d1729; color: #ffffff; }
+    .disclaimer { background: #fef3c7; border-left: 4px solid #d97706; padding: 0.75rem 1rem; margin-top: 1.5rem; }
+  </style>
+</head>
+<body>
+  <h1>EVIDENTRA AI — Forensic Investigation Report</h1>
+  <p><strong>Investigation ID:</strong> {{investigation_id}}</p>
+  <p><strong>Classification:</strong> {{classification}}</p>
+  <div class="disclaimer">
+    Outputs are investigative assessments with documented model limitations and are not court-admissible without independent forensic validation.
+  </div>
+</body>
+</html>

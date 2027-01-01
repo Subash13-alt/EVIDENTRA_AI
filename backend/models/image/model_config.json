@@ -1,0 +1,17 @@
+{
+  "model_id": "Xicor9/efficientnet-b0-ffpp-c23",
+  "architecture": "efficientnet_b0",
+  "weights_file": "efficientnet_b0_ffpp_c23.pth",
+  "download_url": "https://huggingface.co/Xicor9/efficientnet-b0-ffpp-c23/resolve/main/efficientnet_b0_ffpp_c23.pth",
+  "input_size": [224, 224],
+  "normalization": {
+    "mean": [0.485, 0.456, 0.406],
+    "std": [0.229, 0.224, 0.225]
+  },
+  "label_mapping": {
+    "0": "Real",
+    "1": "Fake"
+  },
+  "intended_domain": "Manipulated face imagery (FaceForensics++ C23: DeepFake, FaceSwap, Face2Face, NeuralTextures)",
+  "license": "Research / Academic use subject to FaceForensics++ and ImageNet-pretrained EfficientNet terms"
+}

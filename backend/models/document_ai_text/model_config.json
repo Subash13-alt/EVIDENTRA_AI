@@ -1,0 +1,13 @@
+{
+  "model_id": "Hello-SimpleAI/chatgpt-detector-roberta",
+  "version": "roberta-base-hc3",
+  "id2label": {
+    "0": "Human",
+    "1": "ChatGPT"
+  },
+  "max_tokens": 512,
+  "chunk_content_tokens": 450,
+  "chunk_overlap_tokens": 50,
+  "threshold_calibrated": false,
+  "domain": "AI-generated English text detection (trained primarily on ChatGPT/HC3)"
+}

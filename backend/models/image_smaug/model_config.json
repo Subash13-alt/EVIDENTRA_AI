@@ -1,0 +1,8 @@
+{
+  "model_id": "abacusai/Smaug-AI-Image-Detector",
+  "version": "2026.1",
+  "license": "Apache 2.0",
+  "calibrated_threshold": 0.5,
+  "threshold_calibrated": false,
+  "domain": "General AI-generated image detection (native-resolution 528x528 crops)"
+}

@@ -1,0 +1,12 @@
+{
+  "model_id": "Imagers/imager-1-pro",
+  "version": "1.0",
+  "license": "Apache 2.0",
+  "label_mapping": {
+    "0": "Real",
+    "1": "AI"
+  },
+  "calibrated_threshold": 0.5,
+  "threshold_calibrated": false,
+  "domain": "AI-generated images (DALL-E 3, Midjourney v6, SDXL, SD3)"
+}

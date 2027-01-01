@@ -1,0 +1,174 @@
+# ==============================================================================
+# EVIDENTRA AI - .gitignore (excludes large models, datasets, indexes & runtime)
+# ==============================================================================
+
+# --- Pretrained Model Weights & Large ML Binaries ---
+*.pth
+*.pt
+*.bin
+*.onnx
+*.onnx.data
+*.safetensors
+*.gguf
+*.ckpt
+*.h5
+*.hdf5
+*.tflite
+*.pb
+*.engine
+*.trt
+*.npy
+*.npz
+*.joblib
+
+# Exclude downloaded model directories while keeping manifests, configs & READMEs
+backend/models/**/*
+!backend/models/**/
+!backend/models/**/README.md
+!backend/models/**/model_config.json
+!backend/models/**/LICENSE
+
+# --- Large Datasets (keep READMEs & small config JSONs only) ---
+backend/datasets/**/*
+!backend/datasets/**/
+!backend/datasets/**/README.md
+!backend/datasets/**/dataset_config.json
+!backend/datasets/**/sample_metadata.json
+
+# --- Generated RAG / Vector / Search Indexes (keep built-in Markdown KB docs) ---
+*.faiss
+*.pkl
+*.pickle
+backend/knowledge_base/faiss_index/*
+backend/knowledge_base/bm25_index/*
+backend/knowledge_base/embeddings/*
+backend/knowledge_base/processed/indexed_corpus.jsonl
+!backend/knowledge_base/documents/*.md
+!backend/knowledge_base/documents/*.txt
+!backend/knowledge_base/processed/kb_manifest.json
+
+# --- User Uploads, Temp Artifacts & Generated Reports ---
+backend/uploads/images/*
+backend/uploads/videos/*
+backend/uploads/audios/*
+backend/uploads/documents/*
+backend/uploads/temporary/*
+backend/uploads/artifacts/*
+!backend/uploads/**/.gitkeep
+backend/reports/json/*
+backend/reports/pdf/*
+!backend/reports/dataset_manifest.json
+!backend/reports/model_evaluation.json
+
+# --- Archives & Large Media Files ---
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+*.tif
+*.tiff
+*.dng
+*.raw
+*.psd
+
+# --- Local Databases ---
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# --- Python & Virtual Environments ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Node / Frontend ---
+frontend/node_modules/
+frontend/dist/
+frontend/.next/
+frontend/out/
+node_modules/
+dist/
+*.log
+
+# --- Local Secrets & Environment Files (keep *.env.example templates) ---
+.env
+.env.local
+backend/.env
+frontend/.env
+frontend/.env.local
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+
+# --- IDE & OS Files ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.bak
+*.backup
+*.swp
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables & local secrets
+.env
+.env.local
+.env.example
+backend/.env.example
+backend/.env
+frontend/.env.local
+frontend/.env.example
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Frontend dependencies & builds
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

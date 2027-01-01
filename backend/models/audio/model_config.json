@@ -1,0 +1,24 @@
+{
+  "model_id": "FTIMSDeepFake/deepfake-audio-detector",
+  "base_architecture": "facebook/wav2vec2-xls-r-300m (Wav2Vec2ForSequenceClassification exported to ONNX)",
+  "onnx_file": "w2v2/w2v2.onnx",
+  "external_data_file": "w2v2/w2v2.onnx.data",
+  "download_files": [
+    "w2v2/w2v2.onnx",
+    "w2v2/w2v2.onnx.data"
+  ],
+  "sample_rate": 16000,
+  "channels": 1,
+  "input_name": "input_values",
+  "output_name": "logits",
+  "output_shape": ["batch_size", 1],
+  "sigmoid_positive_label": "FAKE",
+  "normalization": "zero_mean_unit_variance_per_chunk",
+  "label_mapping": {
+    "0": "REAL",
+    "1": "FAKE"
+  },
+  "chunk_seconds": 10.0,
+  "min_duration_seconds": 0.5,
+  "license": "Research and education only (non-commercial; trained on ASVspoof 2019 LA)"
+}

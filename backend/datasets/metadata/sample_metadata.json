@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "note": "Reference metadata schema template for evaluation tooling (not real forensic evidence)",
+  "expected_modalities": ["image", "video", "audio"],
+  "sample_template": {
+    "image": {
+      "device_make_model": "UNKNOWN",
+      "software_tag": "UNKNOWN",
+      "c2pa_status": "UNKNOWN",
+      "exif_fields_example": ["Make", "Model", "DateTimeOriginal", "Software"]
+    },
+    "video": {
+      "container_format": "mov,mp4,m4a,3gp,3g2,mj2",
+      "streams": ["h264", "aac"],
+      "c2pa_status": "UNKNOWN"
+    },
+    "audio": {
+      "sample_rate": 16000,
+      "channels": 1,
+      "c2pa_status": "UNKNOWN"
+    }
+  }
+}
